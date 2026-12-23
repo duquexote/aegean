@@ -54,7 +54,7 @@ export default function Hero() {
     }
 
     function handleConfirm() {
-        window.location.href = 'https://chat.whatsapp.com/KOGuUGX5BGm9cAYgXMIh2h'
+        window.location.href = 'https://chat.whatsapp.com/EiQnkGob8O25ZBVTwnQaOT'
     }
 
     return (
